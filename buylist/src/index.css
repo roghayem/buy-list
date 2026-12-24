@@ -1,0 +1,350 @@
+
+/* =========================
+   Global Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 20px 40px;
+    background: #F8F7F5;
+    font-family: Arial, sans-serif;
+    color: #30382D;
+}
+
+/* =========================
+   Header
+========================= */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.logo i {
+    background: #5D7D54;
+    padding: 12px;
+    border-radius: 50%;
+    color: white;
+    margin-right: 10px;
+}
+
+.logo-name {
+    color: #5D7D54;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* =========================
+   Main Container
+========================= */
+
+.container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* =========================
+   Title
+========================= */
+
+.title {
+    text-align: center;
+    padding-top: 45px;
+}
+
+.title-name {
+    font-weight: 600;
+    font-size: 32px;
+    color: #30382D;
+}
+
+.subtitle {
+    margin-top: 10px;
+    color: #858A7F;
+    font-size: 15px;
+}
+
+/* =========================
+   Add Item
+========================= */
+
+.add-item {
+    margin-top: 30px;
+    width: 100%;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px 10px 18px;
+    background: white;
+    border: 1px solid #E5E9DF;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+.add-item input[type="text"] {
+    padding: 10px 5px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    width: 100%;
+    background: transparent;
+    color: #30382D;
+}
+
+.add-item input::placeholder {
+    color: #A5AA9C;
+}
+
+.fa-plus {
+    font-size: 18px;
+    background: #5D7D54;
+    color: white;
+    padding: 12px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    flex-shrink: 0;
+}
+
+.fa-plus:hover {
+    background: #486641;
+}
+
+/* =========================
+   Filter Buttons
+========================= */
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.all,
+.Active,
+.completed {
+    min-width: 95px;
+    background: white;
+    border: 1px solid #DDE2D7;
+    border-radius: 20px;
+    padding: 9px 16px;
+    color: #687160;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.all:hover,
+.Active:hover,
+.completed:hover {
+    border-color: #5D7D54;
+}
+
+button.active {
+    background: #5D7D54;
+    color: white;
+    border-color: #5D7D54;
+}
+
+/* =========================
+   Shopping List
+========================= */
+
+.lists {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.lists li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-height: 60px;
+    padding: 14px 18px;
+    background: #FFFFFF;
+    border: 1px solid #E5E9DF;
+    border-radius: 12px;
+    transition: 0.2s ease;
+}
+
+.lists li:hover {
+    border-color: #A3AD8B;
+    box-shadow: 0 4px 12px rgba(70, 85, 50, 0.06);
+}
+
+/* Checkbox */
+
+.item-checkbox {
+    width: 19px;
+    height: 19px;
+    accent-color: #5D7D54;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Item Name */
+
+.item-name {
+    flex: 1;
+    color: #343A2C;
+    font-size: 15px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+/* Delete Button */
+
+.delete-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border: none;
+    background: transparent;
+    color: #A5AA9C;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 7px;
+    transition: 0.2s ease;
+    flex-shrink: 0;
+}
+
+.delete-btn:hover {
+    color: #D9534F;
+    background: #FFF1F0;
+}
+.completed-item{
+    color: gray;
+    text-decoration: line-through;
+}
+
+/* =========================
+   Responsive - Tablet
+========================= */
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px 25px;
+    }
+
+    .container {
+        max-width: 600px;
+    }
+
+    .title {
+        padding-top: 35px;
+    }
+
+    .title-name {
+        font-size: 28px;
+    }
+}
+
+/* =========================
+   Responsive - Mobile
+========================= */
+
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .logo i {
+        padding: 9px;
+        font-size: 16px;
+        margin-right: 7px;
+    }
+
+    .logo-name {
+        font-size: 14px;
+    }
+
+    .title {
+        padding-top: 40px;
+    }
+
+    .title-name {
+        font-size: 25px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    .add-item {
+        margin-top: 25px;
+        padding: 8px 10px 8px 14px;
+    }
+
+    .add-item input[type="text"] {
+        font-size: 14px;
+    }
+
+    .fa-plus {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .buttons {
+        gap: 8px;
+        margin-top: 25px;
+    }
+
+    .all,
+    .Active,
+    .completed {
+        min-width: 0;
+        flex: 1;
+        padding: 9px 5px;
+        font-size: 13px;
+    }
+
+    .lists {
+        margin-top: 22px;
+        gap: 10px;
+    }
+
+    .lists li {
+        padding: 12px;
+        gap: 10px;
+        min-height: 55px;
+    }
+
+    .item-name {
+        font-size: 14px;
+    }
+
+    .item-checkbox {
+        width: 17px;
+        height: 17px;
+    }
+}
