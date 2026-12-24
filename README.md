@@ -9,6 +9,12 @@ A simple and interactive Shopping List application built using React. This appli
 
 ---
 
+## 🖼️ Preview
+
+![BuyList Preview](assest/Screenshot_24-12-2026_171140_localhost.jpeg)
+
+---
+
 ## ✨ Features
 
 - Add new shopping items
