@@ -3,10 +3,10 @@
 A simple and interactive Shopping List application built using React. This application allows users to add, delete, complete, and filter shopping items through a clean and user-friendly interface.
 
 ---
-
 ## 🌟 Live Demo
 
-👉 View Live Demo(https://buylist-react-project.netlify.app)
+👉 View Live Demo: [https://github.com/roghayem/buy-list](buylist-react-project.netlify.app)
+
 ---
 
 ## ✨ Features
