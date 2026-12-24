@@ -6,8 +6,8 @@ A simple and interactive Shopping List application built using React. This appli
 
 ## 🌟 Live Demo
 
-👉 [View Live Demo](https://buylist-react-project.netlify.app)
-
+👉 View Live Demo(https://buylist-react-project.netlify.app)
+👉 View Live Demo: [https://roghayem.github.io/to-do-list/](https://roghayem.github.io/to-do-list/)
 ---
 
 ## ✨ Features
